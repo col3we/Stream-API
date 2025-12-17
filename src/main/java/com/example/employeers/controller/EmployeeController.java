@@ -7,9 +7,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
-import com.example.employeers.exceptions.EmployeeException.EmployeeNotFoundException;
-import com.example.employeers.exceptions.EmployeeException.EmployeeStorageIsFullException;
-import com.example.employeers.exceptions.EmployeeException.EmployeeAlreadyAddedException;
+import com.example.employeers.exception.EmployeeException.EmployeeNotFoundException;
+import com.example.employeers.exception.EmployeeException.EmployeeStorageIsFullException;
+import com.example.employeers.exception.EmployeeException.EmployeeAlreadyAddedException;
 
 import java.util.Map;
 
